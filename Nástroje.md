@@ -1,4 +1,4 @@
-Nástroje (angl. __tools__) jsou technikou pro rychlé trénování a vyhodnocování modelů na datasetu. 
+Nástroje (angl. __tools__) jsou způsob, jakým lze trénovat, vyhodnotit a měřit výkon algoritmů pro strojové vidění.
 
 ## Šablony nástrojů
 Šablony nástrojů ([toolů](co_je_tool.md)) jsou předpřipravené nástroje, které si může uživatel při vytváření nového toolu v grafickém rozhraní zvolit a editovat tak již předpřipravený tool. Tyto šablony se nacházejí v adresáři `static/templates/tools`, kde jsou uloženy jako `.json` soubory.
