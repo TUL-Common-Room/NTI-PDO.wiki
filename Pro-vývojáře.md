@@ -1,1 +1,0 @@
-Tato sekce slouží vývojářům, kteří chtějí pracovat s nástroje Autoeval, aby měli dostupné informace k implementaci nových nástrojů a inspekcí.
