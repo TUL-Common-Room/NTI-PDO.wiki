@@ -1,4 +1,3 @@
-# Nástroje
 Nástroje (angl. __tools__) jsou technikou pro rychlé trénování a vyhodnocování modelů na datasetu. 
 
 ## Šablony nástrojů
