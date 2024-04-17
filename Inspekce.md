@@ -1,0 +1,1 @@
+Inspekce jsou 
