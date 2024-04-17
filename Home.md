@@ -1,1 +1,1 @@
-Welcome to the PDO wiki!
+Vítejte v dokumentaci pro bakalářskou práci _Rapidní vývoj algoritmů strojového vidění_.
