@@ -1,9 +1,20 @@
 Nástroje (angl. __tools__) jsou způsob, jakým lze trénovat, vyhodnotit a měřit výkon algoritmů pro strojové vidění. 
 
-## Šablony nástrojů
+```ts
+interface Tool {
+    "name": string;
+    "type": "tool";
+    "value": unknown;
+}
+```
+
+# Tools.json
+`tools.json` je soubor s vyhrazeným názvem, který se nachází ve složce definované v proměnné prostředí `SETTINGS.DATASETS_PATH`. Do tohoto souboru se ukládají konfigurace všech nástrojů a [inspekcí](Inspekce).
+
+# Šablony nástrojů
 Šablony nástrojů jsou předpřipravené nástroje, které si může uživatel při vytváření nového toolu v grafickém rozhraní zvolit a editovat již předpřipravenou konfiguraci. Tyto šablony se nacházejí v adresáři `static/templates/tools`, kde jsou uloženy jako soubory ve výměnném formátu JSON.
 
-### Formát šablony
+## Formát šablony
 ```ts
 export default interface Tool {
     name: string,
@@ -20,7 +31,7 @@ export default interface Tool {
 }
 ```
 
-### Přidání nové šablony
+## Přidání nové šablony
 Přidání nové šablony spočívá v přidání textového souboru ve formátu JSON do adresáře `static/templates/tools`. 
 
 1. Důkladně si prostuduj formát šablony, který je definovaný v předchozí kapitole
