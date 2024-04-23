@@ -26,11 +26,50 @@ Přidat podbalíček do snímku různými způsoby:
 - Přímé úpravy nejsou doporučeny a mělo by se jim vyvarovat co nejvíce to jde.
 
 ### Pomocí grafického rozhraní
+1. V grafickém rozhraní klikni na tlačítko `+Add subpackages`
+![image](https://github.com/Bahamut731lp/PDO/assets/27443880/54319353-fb32-441e-bf25-d673df992a36)
 
+2. Po kliknutí na `+Add subpackages` se rozbalí nabídka tlačítek pro přidání jednotlivých datových typů.
+
+![image](https://github.com/Bahamut731lp/PDO/assets/27443880/bc2bf35f-81c1-4a9c-b1e3-e3ef4616cfba)
+
+3. Klikni na tlačítko s názvem typu, který chceš přidat.
+4. Labeling se tě zeptá na `klíč` a `název` podbalíčku. Tyto políčka vyplň a potvrď tlačítkem `Ok`
+
+![image](https://github.com/Bahamut731lp/PDO/assets/27443880/8734bb3a-51f7-489e-95cf-7bf2dd805ff5)
+
+5. Po vyplnění názvu a klíče se podbalíček přidá do snímku
+6. Pokud se zapne režim kreslení, znamená to, že je podbalíček kreslitelný. Naklikej body na plátně a potvrď tlačítkem uložit.
+
+![image](https://github.com/Bahamut731lp/PDO/assets/27443880/3df6bcac-3c1c-4b70-8bd9-edfb9058f027)
+
+7. Ulož snímek tlačítkem uložit v levém horním rohu nebo klávesovou zkratkou `ctrl+s`
 
 ### Pomocí webového rozhraní
-```bash
-curl
+Přidání podbalíčku pomocí webového rozhraní se používá hlavně v případě, kdy probíhá komunikace s CCM serverem z externí aplikace. Příklad níže využívá knihovnu `requests` a počítá s přítomností konfiguračního modulu `SETTINGS.py`
+```py
+import requests
+import SETTINGS
+
+# Definice dat
+dataset = "vyrobek_c1"
+bigpackage_name = 1000
+subpackage = {
+    "name": "For Training",
+    "type": "bool",
+    "value": False
+}
+
+# Získání obsahu aktuálního snímku
+bigpackage = requests\
+.get(f"http://{SETTINGS.IP_ADDR}:{SETTINGS.PORT}/api/dataset/{dataset}/bigpackage/{bigpackage_name}", timeout=3)\
+.json()
+
+# Přidání podbalíčku do snímku
+bigpackage["for_training"] = subpackage
+
+# Uložení upraveného snímku
+requests.put(f"http://{SETTINGS.IP_ADDR}:{SETTINGS.PORT}/api/dataset/{dataset}/bigpackage/{bigpackage_name}", json=bigpackage, timeout=3)
 ```
 
 ### Pomocí úpravy souborů
