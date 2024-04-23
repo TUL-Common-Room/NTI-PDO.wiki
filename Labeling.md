@@ -20,8 +20,24 @@ Podbalíčky jsou schématem ve výměnném formátu JSON, který slouží ke st
 > <p align="center">Schéma podbalíčku (Typescript)</p>
 
 ### Jak přidat podbalíček
-Přidat podbalíček do snímku 
+Přidat podbalíček do snímku různými způsoby:
+- Využití grafického rozhraní je doporučeno, pokud podbalíčky přidáváš manuálně.
+- Webové rozhraní je doporučeným způsobem pro strojové úpravy pomocí dalších programů.
+- Přímé úpravy nejsou doporučeny a mělo by se jim vyvarovat co nejvíce to jde.
 
-#### Pomocí grafického rozhraní
-#### Pomocí webového rozhraní
-#### Pomocí úpravy souborů
+### Pomocí grafického rozhraní
+### Pomocí webového rozhraní
+### Pomocí úpravy souborů
+>[!caution]
+> - Při přímé úpravě obsahu souborů může dojít k syntaktickým chybám a rozbít tak celý Labeling! Při manipulaci **buď opatrný** a pro jistotu si po úpravě nech obsah zkontrolovat [validátorem](https://jsonlint.com/).
+> - Pořádně si pročti dokumentaci k jednotlivým typům podbalíčků, abys věděl, jaké hodnoty očekává. Při zanedbání tohoto kroku hrozí exploze Labelingu!
+> - Pozor na kódování souboru. Snímky musí používat kódování `utf-8`
+
+1. Najdi složku, ve které máš uložené datasety
+2. Otevři složku datasetu, ve kterém je snímek, který chceš upravit
+3. Najdi soubor s názvem snímku, který chceš upravit, a příponou `.json`
+4. Otevři tento soubor JSON textovým editorem
+5. Soubor uprav a ulož
+
+> [!TIP]
+> Najít cestu ke složce s datasety je snadné. Podívej se do svojí konfigurace v CCM (složka `settings`) a vyhledej proměnnou `DATASETS_PATH`.
