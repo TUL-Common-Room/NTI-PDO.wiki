@@ -8,7 +8,37 @@ interface Tool {
 }
 ```
 
-# Tools.json
+# Správa nástrojů
+## Pomocí Labelingu
+Nástroje jsou v Labelingu zobrazeny v záložce `Autoeval`, která se nachází v pravém bočním panelu. V této záložce je skládací menu s názvem `Tools`, které po rozkliknutí zobrazí seznam nástrojů.
+
+### Přidání nástroje
+1. V Labelingu, záložce `Autoeval`, klikni na tlačítko `+Tool`
+2. Otevře se okno s náhledem datové struktury nástroje vlevo a s výběrem šablony nástroje vpravo.
+> ![image](https://github.com/Bahamut731lp/PDO/assets/27443880/2daf4702-3f95-4581-adf6-103d67361b64)
+> <p align="center">První krok přidávání nástroje</p>
+3. Po kliknutí na šablonu klikni na tlačítko `next` v pravé dolní části okna
+4. Otevře se druhý krok, ve kterém uprav jednotlivé parametry nástroje
+>[!TIP]
+>Potřebuješ vyplnit název podbalíčku a neznáš přesně klíč? Z výběrového menu vedle textového pole přepni z režimu `Plain Text` na `Subpackage`. Tím se textové pole přepne na výběrové menu, kde můžeš vybrat podbalíček podle klíče 👍
+
+> ![image](https://github.com/Bahamut731lp/PDO/assets/27443880/39baceec-87fa-4fb9-a487-5238492722f0)
+> <p align="center">Druhý krok přidávání nástroje</p>
+
+5. Klikni na tlačítko `next` v pravé dolní části okna
+6. Otevře se třetí krok přidávání nástroje. Zde vyplň název klíče a ověř, že všechny kontroly jsou zelené
+> ![image](https://github.com/Bahamut731lp/PDO/assets/27443880/54d83c0c-f1a8-4f13-8bcb-b05bf8282ef0)
+> <p align="center">Třetí krok přidávání nástroje</p>
+
+7. V náhledu si zkontroluj, že je nástroj opravdu správně nastaven
+8. Klikni na tlačítko `save`
+>[!tip]
+>Pokud se nástroj uloží, okno se zavře a zobrazí se hláška o úspěšném uložení.
+
+>[!caution]
+>Pokud dojde k problémům během ukládání, okno se nezavře a zobrazí se hláška, že došlo k problému. V ten moment volej podporu.
+
+## Pomocí souborového systému
 `tools.json` je soubor s vyhrazeným názvem, který se nachází ve složce definované v proměnné prostředí `SETTINGS.DATASETS_PATH`. Do tohoto souboru se ukládají konfigurace všech nástrojů a [inspekcí](Inspekce).
 
 # Šablony nástrojů
