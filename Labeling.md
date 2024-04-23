@@ -26,7 +26,13 @@ Přidat podbalíček do snímku různými způsoby:
 - Přímé úpravy nejsou doporučeny a mělo by se jim vyvarovat co nejvíce to jde.
 
 ### Pomocí grafického rozhraní
+
+
 ### Pomocí webového rozhraní
+```bash
+curl
+```
+
 ### Pomocí úpravy souborů
 >[!caution]
 > - Při přímé úpravě obsahu souborů může dojít k syntaktickým chybám a rozbít tak celý Labeling! Při manipulaci **buď opatrný** a pro jistotu si po úpravě nech obsah zkontrolovat [validátorem](https://jsonlint.com/).
